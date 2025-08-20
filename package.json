@@ -1,0 +1,20 @@
+{
+  "name": "typescript-course",
+  "version": "1.0.0",
+  "description": "A deep dive course into TypeScript and its runtime environments.",
+  "main": "index.js",
+  "scripts": {
+    "tsc": "tsc"
+  },
+  "keywords": [
+    "typescript",
+    "javascript",
+    "learning"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
